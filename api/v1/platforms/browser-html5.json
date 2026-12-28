@@ -1537,10 +1537,10 @@
           "legal_status": "OPEN_LICENSE",
           "asset_requirements": [],
           "verification_status": "UNAVAILABLE",
-          "last_verified": "2026-12-22",
+          "last_verified": "2026-12-28",
           "known_issues": [
             "A real Playwright probe on 2026-12-17 found no canvas or game surface; the launch page now serves a credits landing page only.",
-            "Automated URL re-probe on 2026-12-22: HTTP 200; runtime Playwright verification not yet re-run."
+            "Automated URL re-probe on 2026-12-28: HTTP 200; runtime Playwright verification not yet re-run."
           ],
           "test_report": "https://github.com/pedrammokarrami/AIGAMERIA-HTML5-Game-Archive/actions/runs/50048268902/job/154287797663",
           "web_port_release_year": 2014,
@@ -1745,9 +1745,9 @@
           "legal_status": "UNVERIFIED",
           "asset_requirements": [],
           "verification_status": "UNAVAILABLE",
-          "last_verified": "2026-12-22",
+          "last_verified": "2026-12-28",
           "known_issues": [
-            "Automated URL re-probe on 2026-12-22: HTTP 200; runtime Playwright verification not yet re-run."
+            "Automated URL re-probe on 2026-12-28: HTTP 200; runtime Playwright verification not yet re-run."
           ],
           "test_report": "validation/url-reprobe.json",
           "web_port_release_year": null,
@@ -2193,9 +2193,9 @@
           "legal_status": "UNVERIFIED",
           "asset_requirements": [],
           "verification_status": "UNAVAILABLE",
-          "last_verified": "2026-12-22",
+          "last_verified": "2026-12-28",
           "known_issues": [
-            "Automated URL re-probe on 2026-12-22: HTTP 200; runtime Playwright verification not yet re-run."
+            "Automated URL re-probe on 2026-12-28: HTTP 200; runtime Playwright verification not yet re-run."
           ],
           "test_report": "validation/url-reprobe.json",
           "web_port_release_year": null,
@@ -2515,9 +2515,9 @@
           "legal_status": "UNVERIFIED",
           "asset_requirements": [],
           "verification_status": "UNAVAILABLE",
-          "last_verified": "2026-12-22",
+          "last_verified": "2026-12-28",
           "known_issues": [
-            "Automated URL re-probe on 2026-12-22: HTTP 200; runtime Playwright verification not yet re-run."
+            "Automated URL re-probe on 2026-12-28: HTTP 200; runtime Playwright verification not yet re-run."
           ],
           "test_report": "validation/url-reprobe.json",
           "web_port_release_year": null,
@@ -4802,9 +4802,9 @@
           "legal_status": "UNVERIFIED",
           "asset_requirements": [],
           "verification_status": "UNAVAILABLE",
-          "last_verified": "2026-12-22",
+          "last_verified": "2026-12-28",
           "known_issues": [
-            "Automated URL re-probe on 2026-12-22: HTTP 200; runtime Playwright verification not yet re-run."
+            "Automated URL re-probe on 2026-12-28: HTTP 200; runtime Playwright verification not yet re-run."
           ],
           "test_report": "validation/url-reprobe.json",
           "web_port_release_year": null,

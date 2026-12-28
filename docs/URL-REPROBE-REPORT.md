@@ -1,6 +1,6 @@
 # Archive URL re-probe report
 
-- Checked at: 2026-12-22T10:29:11.075Z
+- Checked at: 2026-12-28T12:51:34.687Z
 - Report file: `validation/url-reprobe.json`
 - Request: real HTTP GET with redirects, 20s timeout, in GitHub Actions.
 - Playable claims added by HTTP: **0** (runtime Playwright verification still required).
@@ -10,14 +10,14 @@
 
 | metric | count |
 |---|---:|
-| Target ports (UNAVAILABLE / BROKEN) | 21 |
-| Probed over HTTP | 21 |
+| Target ports (UNAVAILABLE / BROKEN) | 18 |
+| Probed over HTTP | 18 |
 | No URL | 0 |
-| Reachable (HTTP 2xx/3xx) | 20 |
+| Reachable (HTTP 2xx/3xx) | 17 |
 | Unreachable (HTTP error / network) | 1 |
 | UNAVAILABLE before / after | 17 / 17 |
-| BROKEN before / after | 4 / 1 |
-| BROKEN cleared to UNVERIFIED by HTTP | 3 |
+| BROKEN before / after | 1 / 1 |
+| BROKEN cleared to UNVERIFIED by HTTP | 0 |
 | Runtime Playwright re-runs | 0 |
 
 ## Results
@@ -33,16 +33,13 @@
 | floppy-bird | Project web build | UNAVAILABLE → UNAVAILABLE | 200 | https://nebezb.com/floppybird/ | https://nebezb.com/floppybird/ |
 | fortnite-og | omonkeyzz | UNAVAILABLE → UNAVAILABLE | 200 | https://www.inxanitylabs.com/games/fortnite-og | https://www.inxanitylabs.com/games/fortnite-og |
 | gta-paris-online | nobunaxbt / GTA on X | UNAVAILABLE → UNAVAILABLE | 200 | https://www.inxanitylabs.com/games/gta-paris-online | https://www.inxanitylabs.com/games/gta-paris-online |
-| hexgl | Official HexGL build | BROKEN → UNVERIFIED | 200 | http://hexgl.bkcore.com/play/ | http://hexgl.bkcore.com/play/ |
 | how-to-fish | wasm.rip (port by NotRexed) | UNAVAILABLE → UNAVAILABLE | 200 | https://www.inxanitylabs.com/games/how-to-fish | https://www.inxanitylabs.com/games/how-to-fish |
 | kino-der-toten | a fan remake | UNAVAILABLE → UNAVAILABLE | 200 | https://www.inxanitylabs.com/games/kino-der-toten | https://www.inxanitylabs.com/games/kino-der-toten |
 | mario-kart-8 | mariokart8.online | UNAVAILABLE → UNAVAILABLE | 200 | https://www.inxanitylabs.com/games/mario-kart-8 | https://www.inxanitylabs.com/games/mario-kart-8 |
 | moon-zombies | a fan remake | UNAVAILABLE → UNAVAILABLE | 200 | https://www.inxanitylabs.com/games/moon-zombies | https://www.inxanitylabs.com/games/moon-zombies |
 | mortal-kombat-9 | Lauta (@LautaTWT) | UNAVAILABLE → UNAVAILABLE | 200 | https://www.inxanitylabs.com/games/mortal-kombat-9 | https://www.inxanitylabs.com/games/mortal-kombat-9 |
 | mortal-kombat-armageddon | Lauta (@LautaTWT) | UNAVAILABLE → UNAVAILABLE | 200 | https://www.inxanitylabs.com/games/mortal-kombat-armageddon | https://www.inxanitylabs.com/games/mortal-kombat-armageddon |
-| spore-origins | nomadic_ua | BROKEN → UNVERIFIED | 200 | https://nomadic-ua.itch.io/spore-origins | https://nomadic-ua.itch.io/spore-origins |
 | terraria | omonkeyzz and TAN0RR | UNAVAILABLE → UNAVAILABLE | 200 | https://www.inxanitylabs.com/games/terraria | https://www.inxanitylabs.com/games/terraria |
-| tomb-raider | OpenLara | BROKEN → UNVERIFIED | 200 | http://xproger.info/projects/OpenLara/ | http://xproger.info/projects/OpenLara/ |
 | trombone-champ | wasm.rip (port by gurtmuncher) | UNAVAILABLE → UNAVAILABLE | 200 | https://www.inxanitylabs.com/games/trombone-champ | https://www.inxanitylabs.com/games/trombone-champ |
 | wangan-midnight-maximum-tune-3dx | Wangan Minimum Tune | UNAVAILABLE → UNAVAILABLE | 200 | https://www.inxanitylabs.com/games/wangan-midnight-maximum-tune-3dx | https://www.inxanitylabs.com/games/wangan-midnight-maximum-tune-3dx |
 
